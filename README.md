@@ -137,6 +137,21 @@ python3 monitor.py
 ```
 
 The script writes execution information to standard output. When run by systemd, this output is available through the journal.
+## Example output
+
+A successful monitoring cycle produces output similar to the following (captured from the running system):
+
+```text
+API | OK | API y PostgreSQL funcionan correctamente
+NGINX | OK | Nginx y HTTPS funcionan correctamente
+POSTGRESQL | OK | PostgreSQL activo y aceptando conexiones
+DISCO_PRINCIPAL | OK | 34.3% ocupado (17.1 GB libres)
+DISCO_USB | OK | 0.0% ocupado (1953.1 GB libres)
+MEMORIA RAM | OK | 68.4% RAM disponible (1262 MiB disponibles). Swap utilizada: 0.0%
+BOOT_TIME | OK | Fecha de arranque obtenida correctamente
+CYCLE COMPLETE | 0 alert(s) processed, 0 pending
+```
+
 
 ## systemd deployment
 
@@ -236,6 +251,7 @@ doce-monitor/
 - Runtime state is excluded from the repository.
 - The example configuration contains placeholders only.
 - The systemd service should run with the minimum permissions required.
+- Operational and security incidents are documented in [Incident Log](docs/incidents.md).
 
 ## License
 
