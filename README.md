@@ -1,5 +1,10 @@
 # Doce Monitor
 
+[![CI](https://github.com/javipenya-dev/doce-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/javipenya-dev/doce-monitor/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.13-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![systemd](https://img.shields.io/badge/systemd-oneshot-orange)
+
 A lightweight Linux infrastructure monitoring tool built with Python, systemd and Telegram notifications.
 
 Doce Monitor periodically checks the health of a self-hosted application and its underlying services. It detects service failures, resource issues and system reboots, and sends Telegram alerts when relevant state changes occur.
