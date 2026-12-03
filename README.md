@@ -1,7 +1,7 @@
 # Doce Monitor
 
 [![CI](https://github.com/javipenya-dev/doce-monitor/actions/workflows/ci.yml/badge.svg)](https://github.com/javipenya-dev/doce-monitor/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.13-blue)
+![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![systemd](https://img.shields.io/badge/systemd-oneshot-orange)
 
