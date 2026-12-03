@@ -1,0 +1,40 @@
+# Secretos — NUNCA subir
+config.json
+*.token
+*.secret
+
+# Estado y temporales
+state.json
+state.json.tmp
+
+# Backups locales
+monitor.py.original
+monitor.py.backup-*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Sistema
+.DS_Store
+*.log
+
+# Entornos y herramientas de desarrollo
+.env
+.env.*
+.vscode/
+.idea/
+
+# Cobertura de tests
+.coverage
+htmlcov/
+
+# Scripts y copias de seguridad de desarrollo
+monitor.py.backup-*
+monitor.py.original
+test_alertas.py

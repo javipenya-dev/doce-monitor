@@ -1,0 +1,11 @@
+[Unit]
+Description=Doce Escalones Monitoring Service
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+User=monitor
+Group=monitor
+WorkingDirectory=/opt/doce-monitor
+ExecStart=/usr/bin/python3 /opt/doce-monitor/monitor.py
